@@ -3,15 +3,15 @@
 
 #### if OpenAI
 
-# OPENAI_API_KEY: "YOUR_API_KEY"
-# OPENAI_API_BASE: "YOUR_API_BASE"
+# OPENAI_API_KEY: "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"
+# OPENAI_API_BASE: "https://api.openai.com"
 # OPENAI_PROXY: "http://127.0.0.1:8118"
-OPENAI_API_MODEL: "gpt-4"
+OPENAI_API_MODEL: "gpt-4o-2024-05-13"
 MAX_TOKENS: 1500
 RPM: 10
 
 #### if Anthropic
-#Anthropic_API_KEY: "YOUR_API_KEY"
+#Anthropic_API_KEY: "QnVAaK6MrGk26iSKY4Iu44Z-72WweSfXpv0Zqd9doqxT4NkwQ-azbH5wAA"
 
 #### if AZURE, check https://github.com/openai/openai-cookbook/blob/main/examples/azure/chat.ipynb
 
@@ -24,10 +24,10 @@ RPM: 10
 #### for Search
 
 ## Visit https://serpapi.com/ to get key.
-# SERPAPI_API_KEY: "YOUR_API_KEY"
+# SERPAPI_API_KEY: "d92d654876c12f5c0c29cc94619d84b0178bd1e1ccc24c4cdaffc8d22f34f7f8"
 ## Visit https://console.cloud.google.com/apis/credentials to get key.
 # GOOGLE_API_KEY: "YOUR_API_KEY"
 ## Visit https://programmablesearchengine.google.com/controlpanel/create to get id.
 # GOOGLE_CSE_ID: "YOUR_CSE_ID"
 ## Visit https://serper.dev/ to get key.
-# SERPER_API_KEY: "YOUR_API_KEY"
+# SERPER_API_KEY: "39601128ebc4b80eb3d1d77cf47410747a86e238"
